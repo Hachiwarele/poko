@@ -8,8 +8,8 @@ from pathlib import Path
 from playwright.sync_api import expect, sync_playwright
 
 STORAGE = "poko-collection-v1"
-PIXEL = ("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwC"
-         "AAAAC0lEQVR42mP8/x8AAwMCAO+jh1QAAAAASUVORK5CYII=")
+PIXEL = ("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2j"
+         "AAAALUlEQVR4nGPMWdXMQEvARFPTRy0YtWDUglELRi0YtWDUglELRi0YtWDUAioCAO0jAdlYEUsTAAAAAElFTkSuQmCC")
 FIXTURE = {
     "done": {"pokemon:フシギダネ": 1720000000100, "habitat:緑の草むら": 1720000000100,
              "accessory:custom:123": 1720000000100},
